@@ -13,5 +13,5 @@
 3. 基准站和流动站不要求观测到的是完全相同的一组卫星（基本上流动站和基准站之间的距离在200~300km以内）
 
 **差分的两种实现方式RTK和RTD**
-RTK（Real - time kinematic）实时动态载波相位差分技术；精度可达厘米级
-RTD（Real-twieDtherential）常规实时动态差分技术；精度一般在1~10米
+* RTK（Real - time kinematic）实时动态载波相位差分技术；精度可达厘米级
+* RTD（Real-twieDtherential）常规实时动态差分技术；精度一般在1~10米
